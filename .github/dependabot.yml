@@ -44,6 +44,8 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "@nextcloud/password-confirmation"
         update-types: ["version-update:semver-major"]
+      # The newer releases add an install script (supply-chain stop condition); stay pinned.
+      - dependency-name: "@nextcloud/webpack-vue-config"
     groups:
       npm-minor-patch:
         applies-to: version-updates
